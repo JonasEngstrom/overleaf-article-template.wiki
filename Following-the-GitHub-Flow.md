@@ -1,4 +1,4 @@
-After [[having set up your new article|Setup:-New-Article]] you will probably want to work according to the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow). This page describes what that would look like using [the template](https://github.com/JonasEngstrom/overleaf-article-template).
+After [[having set up your new article|Setup:-New-Article]] you will probably want to work according to the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) (👈 read this page before reading this wiki page, it will make more sense). This page describes what that would look like using [the template](https://github.com/JonasEngstrom/overleaf-article-template).
 
 The following steps make use of [Git](https://www.git-scm.com) and the [GitHub Command Line Tools](https://cli.github.com) and assumes you have installed them and that you have logged in. You will be prompted to log in the first time you run the GitHub Command Line Tools.
 
