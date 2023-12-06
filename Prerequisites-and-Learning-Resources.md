@@ -12,6 +12,10 @@ This is a list of software and services required to use [the template](https://g
 
 Since you are reading this wiki, chances are you are already familiar with [GitHub](https://github.com). If not, [their own documentation](https://docs.github.com) explains how to get started.
 
+# GitHub Command Line Tools
+
+The [GitHub Command Line Tools](https://cli.github.com) are not strictly necessary but can speed up some aspects of working with the template. The [GitHub CLI Manual](https://cli.github.com/manual/) lists the available commands, while the [Getting Started section](https://docs.github.com/en/get-started) of the GitHub docs descries how the commands might be used.
+
 # Overleaf
 
 Git integration is an [Overleaf premium feature](https://www.overleaf.com/learn/how-to/Overleaf_premium_features#Git_and_GitHub_integration), which means that at least the person starting a new project with the template needs to have a paid subscription. Overleaf also has many helpful [LaTeX guides](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes).
