@@ -6,7 +6,7 @@ Get started by following [[these steps|Setup:-New-Article]].
 
 This is a template for an RStudio project using R Markdown to generate LaTeX files for synchronization with Overleaf. It is meant to minimize setup time when starting new scientific papers.
 
-I used a method similar to the one used by this template for syncing locally to Overleaf, when writing the first paper meant for inclusion in my PhD thesis. My hope is that this template will simplify setup of the following articles during my PhD studies.
+I used a method similar to the one used by this template for syncing locally to Overleaf, when writing the first paper meant for inclusion in my PhD thesis. (For anyone interested in the specifics, the setup script I used can be found [here](https://github.com/JonasEngstrom/rstudiooverleafsync).) My hope is that this template will simplify setup of the following articles during my PhD studies.
 
 My ambition is to keep adding automation scripts and documentation—both related to the template itself and to the writing process as a whole—in this wiki. Using it as a notebook of sorts, mainly for my own benefit.
 
