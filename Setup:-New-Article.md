@@ -1,5 +1,3 @@
-# Setting Up a New Article
-
 1. Log into [Overleaf](https://www.overleaf.com/)
 
 2. Click *New Project* in the upper left-hand corner.
