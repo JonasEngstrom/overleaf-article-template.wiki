@@ -1,0 +1,48 @@
+# Setting Up a New Article
+
+1. Log into [Overleaf](https://www.overleaf.com/)
+
+2. Click *New Project* in the upper left-hand corner.
+
+3. Choose *Blank Project*.
+
+4. Give it a name and click *Create*.
+
+5. If you want to use [Zotero](https://www.zotero.org) or [Mendeley](https://www.mendeley.com) for automatic reference management, click the paper icon with the tool tip *New File* in the upper left-hand corner and choose *From Zotero* or *From Mendeley* as appropriate. Keep the name of the file as *references.bib*. Choose *[BibLaTeX](https://github.com/plk/biblatex)* as format (although *[BibTeX](https://tug.org/bibtex/)* should also work.) Click *Create*.
+
+6. In a new web browser tab go to <https://github.com/JonasEngstrom/overleaf-article-template/generate>.
+
+7. Give the repository a name and choose whether you want it to be public or private.
+
+8. Click *Create repository*.
+
+9. Click the *Code* button.
+
+10. Copy the HTTPS or SSH link.
+
+11. Open a terminal prompt.
+
+12. Navigate to the directory where you want to store your project.
+
+13. Run the commands:
+    ```{bash}
+    git clone --recursive <paste link copied from GitHub here>
+    cd <name of the newly cloned directory>
+    ```
+
+14. If you have not previously used [Git](https://www.git-scm.com) with Overleaf, follow the [[steps described here|Setup:-Overleaf-Credentials]] first. Note that this only needs to be done once (and again when the authentication token expires after a year).
+
+15. Go back to the Overleaf tab of the web browser.
+
+16. Click *Menu* in the upper left-hand corner.
+
+17. Copy the link under *Git authentication tokens* (i.e. the one containing an @ symbol). Make sure **not** to copy the preceding `git clone`.
+
+18. Go back to the terminal prompt and run the command (note that the message *Initial commit.* can be changed to your liking):
+    ```{bash}
+    ./sync.sh "Initial commit."
+    ```
+
+19. When prompted `Enter Overleaf SSH or HTTPS address:`, paste the link copied from Overleaf and press enter.
+
+20. You should now be ready to use your new project in [RStudio](https://www.rstudio.com), by opening `main.Rproj`. The article text is in the [R Markdown](https://rmarkdown.rstudio.com) file `main.Rmd`. To stage and commit files to both [GitHub](https://github.com) and Overleaf, simply run the `sync.sh` script again, using the command under step 18 above. Note that you need to run [knitr](https://yihui.org/knitr/) inside RStudio before running `sync.sh` for changes to show up on Overleaf.
