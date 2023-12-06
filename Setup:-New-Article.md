@@ -23,7 +23,7 @@
 12. Navigate to the directory where you want to store your project.
 
 13. Run the commands:
-    ```{bash}
+    ```bash
     git clone --recursive <paste link copied from GitHub here>
     cd <name of the newly cloned directory>
     ```
@@ -37,7 +37,7 @@
 17. Copy the link under *Git authentication tokens* (i.e. the one containing an @ symbol). Make sure **not** to copy the preceding `git clone`.
 
 18. Go back to the terminal prompt and run the command (note that the message *Initial commit.* can be changed to your liking):
-    ```{bash}
+    ```bash
     ./sync.sh "Initial commit."
     ```
 
