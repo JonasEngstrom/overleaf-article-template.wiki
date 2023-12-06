@@ -1,14 +1,14 @@
-# Keeping Biblatex Cite Keys
+# Keeping BibLaTeX Cite Keys
 
-While developing a document, it can be faster and easier to let RStudio format the references. By default the file `vancouver-superscript.csl` is used to guide the formatting, but it can be replaced with a desired format from for example the [Zotero Style Repository](http://zotero.org/styles).
+While developing a document, it can be faster and easier to let [RStudio](https://www.rstudio.com) format the references. By default the file [`vancouver-superscript.csl`](https://www.zotero.org/styles?q=id%3Avancouver-superscript) is used to guide the formatting, but it can be replaced with a desired format from for example the [Zotero Style Repository](http://zotero.org/styles).
 
-When it comes time to publish it can however be desirable to keep the Biblatex cite keys and format the references and bibliography on Overleaf or supplying the `*.bib` file directly to the publisher and having them deal with formatting. To make this easy the template includes the file `preserve-cite-keys.csl` that puts placeholders around the cite keys in the manuscript. A git pre-commit hook in the overleaf submodule then replaces the placeholders with the appropriate LaTeX code.
+When it comes time to publish it can however be desirable to keep the [BibLaTeX](https://github.com/plk/biblatex) cite keys and format the references and bibliography on [Overleaf](https://www.overleaf.com) or supplying the `*.bib` file directly to the publisher and having them deal with formatting. To make this easy the template includes the file [`preserve-cite-keys.csl`](https://github.com/JonasEngstrom/overleaf-article-template/blob/main/preserve-cite-keys.csl) that puts placeholders around the cite keys in the manuscript. A git pre-commit hook in the `overleaf` submodule then replaces the placeholders with the appropriate [LaTeX](https://www.latex-project.org) code.
 
-To use the CSL file, make sure that the line `csl: vancouver-superscript.csl` is commented out and uncomment the line `csl: preserve-cite-keys.csl` in the YAML section at the top of the R Markdown file. The pre-commit hook will take care of the rest. Note that the BibLaTeX style defaults to Vancouver. This can be changed in the LaTeX code or the pre-commit hook.
+To use the [CSL](https://citationstyles.org) file, make sure that the line `csl: vancouver-superscript.csl` is commented out and uncomment the line `csl: preserve-cite-keys.csl` in the [YAML](https://yaml.org) section at the top of the [R Markdown](https://rmarkdown.rstudio.com) file. The pre-commit hook will take care of the rest. Note that the BibLaTeX style defaults to Vancouver. This can be changed in the LaTeX code or the pre-commit hook.
 
 # Using Zotero to Make Life Simpler
 
-If you opt to sync `references.bib` with Zotero (as described on the page [[Setup: New Article|Setup:-New-Article]]) you can facilitate citing further by installing the [*Better BibTeX*](https://retorque.re/zotero-better-bibtex/) plugin in Zotero and changing the following settings:
+If you opt to sync `references.bib` with [Zotero](https://www.zotero.org) (as described on the page [[Setup: New Article|Setup:-New-Article]]) you can facilitate citing further by installing the [*Better BibTeX*](https://retorque.re/zotero-better-bibtex/) plugin in Zotero and changing the following settings:
 
 - Open *Settings* from the *Zotero* menu and go the *Better BibTex* category.
 - Set the *Citation key formula* to `zotero.clean`.
