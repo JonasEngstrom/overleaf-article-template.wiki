@@ -28,6 +28,10 @@ After having set up you article, see [[Following the GitHub Flow|Following-the-G
 
 During the writing process you might want to perform one or more of the following tasks.
 
-### Handle References
+### Handling References
 
 See [[Working With Citations|Working-With-Citations]] for a description on how to handle citations using [Zotero](https://www.zotero.org).
+
+### Importing Data for Analysis
+
+See [[How to Import Data for Analysis|How-to-Import-Data-for-Analysis]] for a description on how to import data for analysis.
