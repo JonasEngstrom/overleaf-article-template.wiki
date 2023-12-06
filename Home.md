@@ -1,6 +1,6 @@
 # TL;DR
 
-Get started by following [these steps](https://github.com/JonasEngstrom/overleaf-article-template/wiki/Setup:-New-Article).
+Get started by following [[these steps|Setup:-New-Article]].
 
 # Description
 
@@ -12,4 +12,4 @@ My ambition is to keep adding automation scripts and documentation—both relate
 
 Since the project is meant as a template, the readme and license files will likely be changed in projects based on the template. Documentation is therefore kept in this wiki to allow it to be accessed and updated independently of any instances created from the template.
 
-To get started, follow the [steps described in the wiki](https://github.com/JonasEngstrom/overleaf-article-template/wiki/Setup:-New-Article).
+To get started, see [[Setup: New Article|Setup:-New-Article]].
