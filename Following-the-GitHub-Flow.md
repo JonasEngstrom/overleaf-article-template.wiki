@@ -41,7 +41,7 @@ gh pr create
 # Merge Pull Request
 
 ```bash
-gh pr merge #1
+gh pr merge 1
 ```
 
 If there are several unmerged pull requests, you can use the following command to find out what number your pull request has:
