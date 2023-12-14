@@ -1,6 +1,6 @@
 # TL;DR
 
-Get started by following [[these steps|Setup:-New-Article]].
+Get started by following [[these steps|Setup:-New-Article]] to set up a new article or [[these steps|Joining-an-Existing-Project]] to join an existing project.
 
 # Description
 
