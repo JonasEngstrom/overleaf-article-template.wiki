@@ -46,3 +46,25 @@
 20. You should now be ready to use your new project in [RStudio](https://www.rstudio.com), by opening `main.Rproj`. The article text is in the [R Markdown](https://rmarkdown.rstudio.com) file `main.Rmd`. To stage and commit files to both [GitHub](https://github.com) and Overleaf, simply run the `sync.sh` script again, using the command under step 18 above. Note that you need to run [knitr](https://yihui.org/knitr/) inside RStudio before running `sync.sh` for changes to show up on Overleaf.
 
 Note, do not give co-authors write access on Overleaf, but rather add them to the project on GitHub, to avoid having merge conflicts break synchronization.
+
+# Protecting the Main Branch
+
+If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one authors), you can follow the steps below.
+
+1. Go to the repository on GitHub.
+
+2. Click *Settings*.
+
+3. Click *Branches*.
+
+4. Click *Add rule*.
+
+5. Make sure that the *Branch name pattern* box says `main`.
+
+6. Check *Require a pull request before merging*.
+
+7. Check *Do not allow bypassing the above setting*.
+
+8. Click *Save changes*.
+
+Now, working according to the [[GitHub Flow|Following-the-GitHub-Flow]] should be more straight forward.
