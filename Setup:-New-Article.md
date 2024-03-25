@@ -57,7 +57,7 @@ If you want to protect the main branch, so that that all commits to `main` requi
 
 3. Click *Branches*.
 
-4. Click *Add rule*.
+4. Click *Add branch protection rule*.
 
 5. Make sure that the *Branch name pattern* box says `main`.
 
