@@ -24,7 +24,7 @@
 
 13. Run the commands:
     ```bash
-    git clone --recursive <paste link copied from GitHub here>
+    git clone --recursive <paste link copied from GitHub here> <desired name of local directory>
     cd <name of the newly cloned directory>
     ```
 
