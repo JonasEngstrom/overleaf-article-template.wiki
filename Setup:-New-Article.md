@@ -51,6 +51,9 @@ Note, do not give co-authors write access on Overleaf, but rather add them to th
 
 If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one authors), you can follow the steps below.
 
+> [!NOTE]
+> Branch protection rules will not be enforced for private repositories, unless you have an Enterprise or Team plan.
+
 1. Go to the repository on GitHub.
 
 2. Click *Settings*.
