@@ -40,3 +40,33 @@ To use the virtual environment add `Sys.setenv(RETICULATE_PYTHON = '.venv/bin/py
 ```bash
 echo "Sys.setenv(RETICULATE_PYTHON = '.venv/bin/python')" >> .Rprofile
 ```
+
+## Transferring Data between R and Python
+
+### R to Python
+
+To access R data from a Python block use the `r` object:
+
+```r
+variable_created_in_r <- 'so long and thanks for all the fish'
+```
+
+```python
+print(r.variable_created_in_r)
+```
+
+### Python to R
+
+To access data Python data from R, the `reticulate` package needs to be loaded in R, after which the data can be accessed by using the `py` object:
+
+```r
+library(reticulate)
+```
+
+```python
+variable_created_in_python = ['all work', 'no play']
+```
+
+```r
+print(py$variable_created_in_python)
+```
