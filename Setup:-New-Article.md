@@ -9,7 +9,7 @@
 5. If you want to use [Zotero](https://www.zotero.org) or [Mendeley](https://www.mendeley.com) for automatic reference management, click the paper icon with the tool tip *New File* in the upper left-hand corner and choose *From Zotero* or *From Mendeley* as appropriate. Keep the name of the file as *references.bib*. Choose *[BibLaTeX](https://github.com/plk/biblatex)* as format (although *[BibTeX](https://tug.org/bibtex/)* should also work.) Click *Create*.
 
 > [!TIP]
-> If GitHub Command Line tools are installed, [this script](https://github.com/JonasEngstrom/overleaf-article-template/blob/main/setup_new_article.sh) can be run to speed up the following steps. Just download the script to the desired parent directory and run the command `./setup_new_article.sh <desired_project_name> "<Overleaf URL>"`. For instructions on how to find the Overleaf URL, see steps 15-17 below. The script file can be deleted, once it has been run."
+> If GitHub Command Line tools are installed, [this script](https://github.com/JonasEngstrom/overleaf-article-template/blob/main/setup_new_article.sh) can be run to speed up the following steps. Just download the script to the desired parent directory and run the command `./setup_new_article.sh <desired_project_name> "<Overleaf URL>"`. For instructions on how to find the Overleaf URL, see steps 15-17 below. The script file can be deleted, once it has been run." To download the script directly from the terminal the following command can be used `curl -OL https://api.github.com/repos/JonasEngstrom/overleaf-article-template/contents/setup_new_article.sh`.
 
 6. In a new web browser tab go to <https://github.com/JonasEngstrom/overleaf-article-template/generate>.
 
