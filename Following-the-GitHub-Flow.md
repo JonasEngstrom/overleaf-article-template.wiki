@@ -61,3 +61,21 @@ Synd with [Overleaf](https://www.overleaf.com) by running the following command,
 ```bash
 ./sync.sh
 ```
+
+# Using GitHub Command Line Tools to Create Branches
+
+To create a new branch from an issue using GitHub Command Line Tools follow the steps below.
+
+## Find Out the Issue’s Number
+
+```bash
+gh issue list
+```
+
+## Create a New Branch and Name it
+
+```bash
+gh issue develop 43 -cn branch-name
+```
+
+Pull requests are created and merged as described above, under [Create a Pull Request](#create-a-pull-request) and the following sections.
