@@ -7,3 +7,7 @@
 ## Hyperparameter Tuning
 
 - [Tuning model parameters using Tidymodels](https://www.tidymodels.org/start/tuning/)
+
+## Reference Handling
+
+- [Rich Text Formatting in Zotero Titles](https://www.zotero.org/support/kb/rich_text_bibliography)
