@@ -56,25 +56,7 @@
 
 # Protecting the Main Branch
 
-If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one authors), you can follow the steps below.
+If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one authors), you can do so under *Settings* in the repo. It makes working according to the [[GitHub Flow|Following-the-GitHub-Flow]] more straight forward.
 
 > [!NOTE]
 > Branch protection rules will not be enforced for private repositories, unless you have an Enterprise or Team plan.
-
-1. Go to the repository on GitHub.
-
-2. Click *Settings*.
-
-3. Click *Branches*.
-
-4. Click *Add branch protection rule*.
-
-5. Make sure that the *Branch name pattern* box says `main`.
-
-6. Check *Require a pull request before merging*.
-
-7. Check *Do not allow bypassing the above setting*.
-
-8. Click *Save changes*.
-
-Now, working according to the [[GitHub Flow|Following-the-GitHub-Flow]] should be more straight forward.
