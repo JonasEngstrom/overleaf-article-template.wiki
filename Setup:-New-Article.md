@@ -56,7 +56,7 @@
 
 # Protecting the Main Branch
 
-If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one authors), you can do so under *Settings* in the repo. It makes working according to the [[GitHub Flow|Following-the-GitHub-Flow]] more straight forward.
+If you want to protect the main branch, so that that all commits to `main` require a pull request from another branch (which is probably a good idea if there are more than one author), you can do so under *Settings* in the repo. It makes working according to the [[GitHub Flow|Following-the-GitHub-Flow]] more straight forward.
 
 > [!NOTE]
 > Branch protection rules will not be enforced for private repositories, unless you have an Enterprise or Team plan.
