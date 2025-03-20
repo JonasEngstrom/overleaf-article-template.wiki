@@ -11,3 +11,7 @@
 ## Reference Handling
 
 - [Rich Text Formatting in Zotero Titles](https://www.zotero.org/support/kb/rich_text_bibliography)
+
+- [R Markdown Cookbook---Bibliographies and citations](https://bookdown.org/yihui/rmarkdown-cookbook/bibliography.html)
+
+- [Zotero Style Repository](https://www.zotero.org/styles)
