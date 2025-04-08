@@ -15,3 +15,7 @@
 - [R Markdown Cookbook—Bibliographies and citations](https://bookdown.org/yihui/rmarkdown-cookbook/bibliography.html)
 
 - [Zotero Style Repository](https://www.zotero.org/styles)
+
+## Markdown
+
+- [Extended Markdown Syntax](https://www.markdownguide.org/extended-syntax/)
