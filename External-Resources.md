@@ -16,6 +16,8 @@
 
 - [Zotero Style Repository](https://www.zotero.org/styles)
 
+- [Removing fields from BibLaTeX bibliography](https://tex.stackexchange.com/questions/591736/removing-bibliography-fields)
+
 ## Markdown
 
 - [Extended Markdown Syntax](https://www.markdownguide.org/extended-syntax/)
