@@ -18,6 +18,8 @@
 
 - [Removing fields from BibLaTeX bibliography](https://tex.stackexchange.com/questions/591736/removing-bibliography-fields)
 
+- [Overleaf’s BibLaTeX guide](https://www.overleaf.com/learn/latex/Bibliography_management_with_biblatex) (contains info on how to customize bibliographies)
+
 ## Markdown
 
 - [Extended Markdown Syntax](https://www.markdownguide.org/extended-syntax/)
