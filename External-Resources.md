@@ -25,3 +25,5 @@
 - [Extended Markdown Syntax](https://www.markdownguide.org/extended-syntax/)
 
 - [The Complete Guide of Readme Markdown Syntax](https://github.com/darsaveli/Readme-Markdown-Syntax)
+
+- [Alerts in GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts)
