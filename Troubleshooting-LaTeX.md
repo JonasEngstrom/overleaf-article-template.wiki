@@ -11,3 +11,10 @@ If you don’t yet have Homebrew, see [these instructions](https://brew.sh). The
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
+
+## Sync Conflicts on Overleaf
+
+If a coauthor makes changes on Overleaf instead of adding comments or editing code directly on GitHub a sync conflict might occur. If happens, the script [`fix_coauthor_edits.sh`](https://github.com/JonasEngstrom/overleaf-article-template/blob/main/fix_coauthor_edits.sh) can be used to overwrite the changes to `main.tex` on Overleaf with the local copy of the same file.
+
+> [!CAUTION]
+> Running [`fix_coauthor_edits.sh`](https://github.com/JonasEngstrom/overleaf-article-template/blob/main/fix_coauthor_edits.sh) will overwrite changes made `main.tex` on Overleaf. Be sure to incorporate any changes you wish to keep from Overleaf, into the local file before running the script.
