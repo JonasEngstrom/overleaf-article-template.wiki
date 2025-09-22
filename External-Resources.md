@@ -27,3 +27,5 @@
 - [The Complete Guide of Readme Markdown Syntax](https://github.com/darsaveli/Readme-Markdown-Syntax)
 
 - [How to use alerts in GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts)
+
+- [Complete list of GitHub Markdown emjoi markup](https://gist.github.com/rxaviers/7360908) (the list is not entirely complete).
