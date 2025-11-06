@@ -31,3 +31,5 @@
 - [Complete list of GitHub Markdown emjoi markup](https://gist.github.com/rxaviers/7360908) (the list is not entirely complete).
 
 - [Rmarkdown Cheatsheet](https://rstudio.github.io/cheatsheets/html/rmarkdown.html)
+
+- [Using Markdown to format ggplot text](https://wilkelab.org/ggtext/)
