@@ -33,3 +33,5 @@
 - [Rmarkdown Cheatsheet](https://rstudio.github.io/cheatsheets/html/rmarkdown.html)
 
 - [Using Markdown to format ggplot text](https://wilkelab.org/ggtext/)
+
+- [Turning a table to landscape format using Markdown and LaTeX](https://tex.stackexchange.com/questions/580386/how-to-rotate-a-markdown-table-to-landscape-solutions-ive-tried-print-the-mark)
